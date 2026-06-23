@@ -1,5 +1,9 @@
 # Jenkins-Port-Change
 
+### Step 0: Create directory
+```bash
+sudo mkdir -p /etc/systemd/system/jenkins.service.d/
+```
 
 ### Step 1 : Verify if any `overide.conf` file exits
 
